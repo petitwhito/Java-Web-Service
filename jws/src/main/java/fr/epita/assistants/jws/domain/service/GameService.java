@@ -403,7 +403,7 @@ public void Explode(Long gameId, Long playerId, int posX, int posY)
 
     if (gm.game_map.get(posY + 1).charAt(posX) == 'W')
     {
-        String s = gm.game_map.get(posY + 1).substring(0, posX) + 'G' + gm.game_map.get(posY).substring(posX + 1);
+        String s = gm.game_map.get(posY + 1).substring(0, posX) + 'G' + gm.game_map.get(posY + 1).substring(posX + 1);
         gm.game_map.set(posY + 1, s);
     }
 
@@ -413,7 +413,7 @@ public void Explode(Long gameId, Long playerId, int posX, int posY)
 
     if (gm.game_map.get(posY - 1).charAt(posX) == 'W')
     {
-        String s = gm.game_map.get(posY - 1).substring(0, posX) + 'G' + gm.game_map.get(posY).substring(posX + 1);
+        String s = gm.game_map.get(posY - 1).substring(0, posX) + 'G' + gm.game_map.get(posY - 1).substring(posX + 1);
         gm.game_map.set(posY - 1, s);
     }
 
